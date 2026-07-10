@@ -13,6 +13,7 @@ Random number generation
 Simple game logic
 
 Live Example:
+
 https://github.com/user-attachments/assets/9989aa2e-1a7c-48ca-979f-e2c7db987797
 
 
